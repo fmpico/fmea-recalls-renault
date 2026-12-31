@@ -1,0 +1,302 @@
+[
+ {
+  "id": "tubo",
+  "nome": "Tubo de combustível mal posicionado",
+  "modelo": "Kwid",
+  "etapa": "Montagem",
+  "un": "16.798",
+  "de": "2016-03-01",
+  "ate": "2017-09-27",
+  "aviso": "2017-11-21",
+  "funcao": "Levar o combustível ao motor sem contato com outras peças",
+  "modo": "Tubo montado na posição errada",
+  "efeito": "O tubo pode furar, vazar e causar incêndio",
+  "causa": "Montagem inadequada do tubo, segundo o aviso",
+  "ctrl": "Conferência visual do operador",
+  "S": 10,
+  "O": 7,
+  "D": 8,
+  "js": "O aviso cita risco de lesões graves ou fatais, sem sinal prévio claro.",
+  "jd": "O carro chegou ao cliente com o defeito: nenhum controle da fábrica o barrou.",
+  "acao": {
+   "txt": "Usar um dispositivo de encaixe que só aceite o tubo na posição certa e uma câmera que confira a distância até as peças vizinhas.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 2,
+   "D": 3
+  },
+  "fontes": [
+   [
+    "Renault",
+    "https://www.renault.com.br/recall/recall-kwid.html"
+   ],
+   [
+    "Gazeta do Povo",
+    "https://www.gazetadopovo.com.br/automoveis/recem-lancado-renault-kwid-ja-tem-recall-para-todos-os-carros-vendidos-2crgfrsrxiiqaw9f3b81vvc93/"
+   ]
+  ],
+  "nota": ""
+ },
+ {
+  "id": "servo",
+  "nome": "Vedação do servo-freio deformada",
+  "modelo": "Duster e Oroch",
+  "etapa": "Peça comprada",
+  "un": "11.667",
+  "de": "2017-08-23",
+  "ate": "2018-03-08",
+  "aviso": "2019-04-26",
+  "funcao": "Multiplicar a força do pé no pedal de freio",
+  "modo": "Membrana de vedação deformada",
+  "efeito": "O pedal endurece e a frenagem pode ficar deficiente",
+  "causa": "O documento oficial não explica por que a membrana se deformou",
+  "ctrl": "Teste de vedação da peça nova",
+  "S": 9,
+  "O": 6,
+  "D": 9,
+  "js": "Pode causar acidente, mas o pedal duro é um sinal perceptível.",
+  "jd": "A Renault só encontrou o problema num teste em março de 2019, um ano depois do último carro afetado.",
+  "acao": {
+   "txt": "Testar a vedação por lote depois de envelhecer a peça em calor, antes de liberar para a linha.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 3,
+   "D": 4
+  },
+  "fontes": [
+   [
+    "Ministério da Justiça",
+    "https://www.mpmg.mp.br/data/files/12/B7/DA/09/0A44A7109CEB34A7760849A8/Ve_culos%20Renault%20Duster%20e%20Duster%20Oroch%20fabricados%20entre%2023%20de%20agosto%20de%202017%20e%208%20de%20mar_o%20de%202018_%20modelos%202017%20e%202018.pdf"
+   ]
+  ],
+  "nota": ""
+ },
+ {
+  "id": "oleo",
+  "nome": "Orifício de óleo fora da medida",
+  "modelo": "Sandero, Logan, Duster, Oroch e Captur",
+  "etapa": "Usinagem",
+  "un": "3.943",
+  "de": "2019-07-24",
+  "ate": "2020-01-21",
+  "aviso": "2020-09-08",
+  "funcao": "Alimentar o motor com óleo na vazão certa",
+  "modo": "Diâmetro do orifício fora do especificado",
+  "efeito": "O motor pode travar e, em caso extremo, pegar fogo",
+  "causa": "Não conformidade de diâmetro; a origem não foi divulgada",
+  "ctrl": "Medição por amostra",
+  "S": 10,
+  "O": 6,
+  "D": 8,
+  "js": "O aviso cita risco de lesões graves ou fatais, sem sinal prévio claro.",
+  "jd": "O carro chegou ao cliente com o defeito: nenhum controle da fábrica o barrou.",
+  "acao": {
+   "txt": "Medir o diâmetro de todas as peças na própria linha e trocar a broca por contagem de ciclos.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 3,
+   "D": 2
+  },
+  "fontes": [
+   [
+    "Ministério da Justiça",
+    "https://www.mpmg.mp.br/data/files/BC/C6/15/F4/0A44A7109CEB34A7760849A8/Ve_culos%20Renault%20modelos%20Captur_%20Sandero_%20Logan_%20Duster_%20Oroch%20e%20Motor%20HR16_%20fabricados%20entre%2024.7.2019%20e%2021.1.2020.pdf"
+   ],
+   [
+    "AutoIndústria",
+    "https://www.autoindustria.com.br/2020/09/08/renault-faz-recalls-para-42-mil-veiculos/"
+   ]
+  ],
+  "nota": ""
+ },
+ {
+  "id": "airbag",
+  "nome": "Airbag que se rompe no calor",
+  "modelo": "Duster e Oroch",
+  "etapa": "Peça comprada",
+  "un": "10.852",
+  "de": "2016-09-14",
+  "ate": "2019-06-19",
+  "aviso": "2019-11-12",
+  "funcao": "Proteger o motorista numa colisão",
+  "modo": "A estrutura não suporta a tensão térmica",
+  "efeito": "O airbag pode falhar na colisão e ferir o motorista",
+  "causa": "Não conformidade no airbag do fornecedor",
+  "ctrl": "Teste de rotina no fornecedor",
+  "S": 10,
+  "O": 7,
+  "D": 6,
+  "js": "Falha num item de segurança, sem nenhum sinal para o motorista.",
+  "jd": "Um teste de rotina do fornecedor achou o problema, mas depois de quase três anos de produção.",
+  "acao": {
+   "txt": "Testar cada lote a 85 °C antes do embarque e reter as peças até sair o resultado.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 3,
+   "D": 3
+  },
+  "fontes": [
+   [
+    "Ministério da Justiça",
+    "https://www.mpmg.mp.br/data/files/1D/37/35/A6/0A44A7109CEB34A7760849A8/Ve_culos%20Renault_%20modelo%20Novo%20Duster%20e%20Oroch_%20fabricados%20entre%2014.9.2016%20at_%2019.6.2019.pdf"
+   ]
+  ],
+  "nota": ""
+ },
+ {
+  "id": "torque",
+  "nome": "Parafusos sem o torque correto",
+  "modelo": "Sandero, Logan, Duster e Oroch",
+  "etapa": "Aperto",
+  "un": "24.814",
+  "de": "2016-08-03",
+  "ate": "2016-09-29",
+  "aviso": "2017-02-23",
+  "funcao": "Prender o eixo traseiro e o berço do motor",
+  "modo": "Parafuso apertado fora do torque especificado",
+  "efeito": "Os parafusos podem deformar ou quebrar, com perda de dirigibilidade",
+  "causa": "Falha na aplicação do torque durante a montagem",
+  "ctrl": "Aperto com conferência por amostra",
+  "S": 10,
+  "O": 5,
+  "D": 8,
+  "js": "O aviso cita risco de acidente, sem sinal prévio claro para o motorista.",
+  "jd": "O carro chegou ao cliente com o defeito: nenhum controle da fábrica o barrou.",
+  "acao": {
+   "txt": "Usar parafusadeira eletrônica que registre torque e ângulo de cada ponto e pare a linha quando um deles não fechar.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 2,
+   "D": 2
+  },
+  "fontes": [
+   [
+    "Motor Show",
+    "https://motorshow.com.br/renault-anuncia-recall-de-quatro-modelos-no-brasil"
+   ],
+   [
+    "Car Blog",
+    "https://www.car.blog.br/2017/02/renault-sandero-logan-duster-e-oroch.html?m=0"
+   ]
+  ],
+  "nota": ""
+ },
+ {
+  "id": "rosca",
+  "nome": "Roscas do eixo traseiro mal usinadas",
+  "modelo": "Duster",
+  "etapa": "Usinagem",
+  "un": "",
+  "de": "2024-09-16",
+  "ate": "2024-12-06",
+  "aviso": "2025-05-16",
+  "funcao": "Fixar o rolamento do eixo traseiro à carroceria",
+  "modo": "Rosca usinada com defeito",
+  "efeito": "A fixação pode afrouxar ou faltar, e o eixo pode se soltar",
+  "causa": "Falha no processo de usinagem das roscas",
+  "ctrl": "Verificação de roscas por amostra",
+  "S": 10,
+  "O": 5,
+  "D": 8,
+  "js": "O aviso cita risco de acidente, sem sinal prévio claro para o motorista.",
+  "jd": "O carro chegou ao cliente com o defeito: nenhum controle da fábrica o barrou.",
+  "acao": {
+   "txt": "Passar um calibrador em todas as roscas e instalar um sensor que avise quando a ferramenta quebrar ou gastar.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 2,
+   "D": 3
+  },
+  "fontes": [
+   [
+    "Revista Oeste",
+    "https://revistaoeste.com/brasil/renault-convoca-proprietarios-do-duster-para-recall/"
+   ],
+   [
+    "AutoPapo",
+    "https://autopapo.com.br/noticia/recall-renault-duster-kwid-eixo-traseiro/"
+   ]
+  ],
+  "nota": "As fontes divergem na data: uma cita atendimento desde 16/05/2025, outras noticiam o anúncio em 05/06/2025. A conta usa a primeira."
+ },
+ {
+  "id": "roda",
+  "nome": "Rodas traseiras com fixação insuficiente",
+  "modelo": "Kardian",
+  "etapa": "Aperto",
+  "un": "",
+  "de": "2024-03-15",
+  "ate": "2024-05-03",
+  "aviso": "2024-07-15",
+  "funcao": "Manter as rodas presas ao cubo",
+  "modo": "Parafusos da roda com fixação insuficiente",
+  "efeito": "Ruído e deslocamento da roda, com risco de acidente",
+  "causa": "Falha de produção, possivelmente por deterioração da rosca do tambor",
+  "ctrl": "Aperto com torque final",
+  "S": 9,
+  "O": 5,
+  "D": 8,
+  "js": "O aviso cita lesões fatais, mas o ruído pode alertar o motorista.",
+  "jd": "O carro chegou ao cliente com o defeito: nenhum controle da fábrica o barrou.",
+  "acao": {
+   "txt": "Passar um calibrador na rosca de todos os tambores e analisar a curva de torque e ângulo no aperto da roda.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 3,
+   "D": 3
+  },
+  "fontes": [
+   [
+    "Renault",
+    "https://www.renault.com.br/recall/recall-kardian.html"
+   ]
+  ],
+  "nota": ""
+ },
+ {
+  "id": "solda",
+  "nome": "Solda do berço do motor pode romper",
+  "modelo": "Kwid",
+  "etapa": "Solda",
+  "un": "1.918",
+  "de": "2017-09-09",
+  "ate": "2017-09-16",
+  "aviso": "2018-01-20",
+  "funcao": "Sustentar o motor e parte da suspensão",
+  "modo": "Solda se rompe",
+  "efeito": "Perda de dirigibilidade, com risco de acidente",
+  "causa": "Não conformidade de execução do fornecedor",
+  "ctrl": "Inspeção visual do cordão",
+  "S": 10,
+  "O": 3,
+  "D": 8,
+  "js": "O aviso cita risco de acidente, sem sinal prévio claro para o motorista.",
+  "jd": "O carro chegou ao cliente com o defeito: nenhum controle da fábrica o barrou.",
+  "acao": {
+   "txt": "Registrar os parâmetros de solda de cada peça, bloquear as que saírem da faixa e fazer ensaio destrutivo por lote do fornecedor.",
+   "resp": "",
+   "prazo": "",
+   "status": "Proposta",
+   "O": 2,
+   "D": 3
+  },
+  "fontes": [
+   [
+    "Renault",
+    "https://www.renault.com.br/recall/recall-kwid.html"
+   ],
+   [
+    "Vrum",
+    "https://www.vrum.com.br/noticias/ha-menos-de-seis-meses-do-lancamento-renault-kwid-tem-seu-terceiro-recall/"
+   ]
+  ],
+  "nota": ""
+ }
+]

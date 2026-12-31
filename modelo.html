@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>FMEA de recalls Renault</title>
+<meta name="claude:search" content="FMEA de processo interativo com oito falhas de fabricação que viraram recall da Renault no Brasil. A pessoa abre um caso, muda severidade, ocorrência e detecção, planeja uma ação e vê o risco cair; também cadastra as próprias falhas. Página editorial branca com vermelho e azul; ferramenta de qualidade, análise de modos de falha, plano de ação.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef3f5);--mut:light-dark(#4d5a61,#a9b8c0);--red:light-dark(#e3120b,#ff6257);--sl:light-dark(#10709c,#3f9fd0);--pan:light-dark(#e3ecf0,#1a272e);--line:light-dark(#c3d0d6,#34454e);--n1:light-dark(#d3e4ec,#23424f);--n2:light-dark(#f6cfc8,#5b302e);--n3:light-dark(#cf2a20,#bd3128)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(27px,3.6vw,38px)}h3{font-size:26px}h4{font-size:16px;font-weight:600;margin:0}
+p{margin:0;max-width:66ch}a{color:var(--sl);text-underline-offset:3px}small,.s{font-size:14px;color:var(--mut)}
+.b{padding:clamp(30px,4.5vw,60px) max(5vw,16px)}.w{max-width:1160px;margin:auto}.pan{background:var(--pan)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:1px solid var(--ink);background:none;border-radius:4px;padding:8px 16px;font-weight:500}
+input,select,textarea{width:100%;min-height:44px;border:1px solid var(--mut);border-radius:4px;background:var(--bg);padding:8px 10px}textarea{min-height:92px;resize:vertical}
+:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
+.pr{display:inline-block;border-radius:3px;padding:2px 8px;font-size:14px;font-weight:600;white-space:nowrap}.Alta{background:var(--n3);color:#fff}.Média{background:var(--n2)}.Baixa{background:var(--n1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{padding-top:0}.tab{width:46px;height:16px;background:var(--red);margin-bottom:24px}.hero h1+p{margin:16px 0 26px;font-size:17px}
+.g{margin-top:12px}.g>div{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 92px;grid-template-areas:"n t v";gap:4px 18px;align-items:center;padding:7px 0}.g span{grid-area:n;line-height:1.35}.g small{display:block}.g b{grid-area:v;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.tr{grid-area:t;height:22px;display:flex;gap:2px}.tr i{display:block;height:100%}.tr i:first-child{background:var(--red)}.tr i:last-child{background:var(--sl);border-radius:0 4px 4px 0}
+.lg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 6px}.lg span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px;background:var(--k)}
+@media(max-width:700px){.g>div{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n v" "t t"}.tr{height:16px}}
+</style>
+<header class="b hero"><div class="w"><div class="tab"></div>
+<h1>Oito falhas saíram da fábrica e viraram recall</h1>
+<p>Nestes recalls da Renault no Brasil, passaram de 4 meses a mais de 3 anos entre o primeiro carro afetado e a convocação dos donos. A mediana foi de 327 dias.</p>
+<div class="lg s"><span style="--k:var(--red)">Período em que saíram carros afetados</span><span style="--k:var(--sl)">Do último carro afetado até a convocação</span></div>
+<div class="g" id="g"></div></div></header>
+
+<style>
+.q{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 40px;margin-top:22px}@media(max-width:820px){.q{grid-template-columns:minmax(0,1fr)}}.q h4{font-size:18px;margin-bottom:4px}
+</style>
+<section class="b pan"><div class="w"><h2>Que controle teria barrado cada carro?</h2><p style="margin-top:12px">O FMEA responde a isso com três notas de 1 a 10. Multiplicadas, elas formam o NPR, o número de prioridade de risco.</p><div class="q">
+<div><h4>Severidade</h4><p>O tamanho do dano se a falha chegar ao cliente. Vem do risco descrito no recall.</p></div>
+<div><h4>Ocorrência</h4><p>Com que frequência a causa aparece. É estimada pelo tempo de produção afetada.</p></div>
+<div><h4>Detecção</h4><p>A chance de a falha escapar. Quanto maior a nota, pior o controle. É estimada, mas parte de um fato: todas escaparam.</p></div></div></div></section>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}.top select{width:auto}.top label{display:flex;align-items:center;gap:8px}
+.ap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:34px;align-items:start}
+#ls{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}#ls button{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;padding:11px 10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-weight:400;line-height:1.35}
+#ls button[aria-pressed=true]{background:var(--pan)}#ls b{font-weight:600}#ls .v{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}#ls .pr{justify-self:end;align-self:start}
+.fx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin:18px 0 24px}.fx p{margin-top:1px}.fx label{display:block}
+.nt{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px}.nt output{font:600 30px/1 "Source Serif 4",Georgia,serif}.nt input{grid-column:1/-1;min-height:30px;padding:0;border:0;accent-color:var(--sl);background:none}.nt p{grid-column:1/-1}
+.tg{font-size:13px;font-weight:500;border:1px solid var(--mut);border-radius:3px;padding:0 6px;margin-left:8px;color:var(--mut)}.tg.r{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;background:var(--pan);padding:18px;border-radius:4px;margin:22px 0}.ba b{display:block;font:600 42px/1.1 "Source Serif 4",Georgia,serif}.ba>span{font-size:28px}
+.ac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-top:12px}.ac .f{grid-column:1/-1}.ac label{font-size:14px;color:var(--mut)}.ac label>*{margin-top:4px;color:var(--ink);font-size:16px}
+#msg{min-height:24px}
+@media(max-width:860px){.ap{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.fx,.ac{grid-template-columns:minmax(0,1fr)}.ba{padding:14px;gap:10px}.ba b{font-size:34px}}
+</style>
+<section class="b"><div class="w"><h2>Reduza o risco de cada falha</h2><p style="margin-top:12px">Escolha uma falha, mude as notas e planeje a ação. As oito começam com prioridade alta porque já causaram um recall. O que você altera fica salvo só neste navegador.</p>
+<div class="top"><label for="et">Etapa <select id="et"></select></label><button id="nova">Cadastrar falha</button><button id="cp">Copiar tabela</button><button id="rs">Restaurar exemplos</button><span id="msg" class="s" role="status"></span></div>
+<div class="ap"><ul id="ls"></ul><div id="d"></div></div></div></section>
+
+<style>.me{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 52px;margin-top:24px}.me h3{font-size:22px;margin-bottom:10px}.me ul{margin:0;padding-left:19px}.me li+li{margin-top:9px}@media(max-width:820px){.me{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="b pan"><div class="w"><h2>O que é real e o que é estimado</h2><div class="me">
+<div><h3>Vem dos recalls</h3><ul>
+<li>Modelo, datas de fabricação, defeito, risco e quantidade, quando divulgada.</li>
+<li>A severidade, aplicada por uma regra simples: 10 quando há risco de acidente sem aviso, 9 quando o motorista pode perceber um sinal antes.</li>
+<li>Carro afetado é carro convocado para verificação. Nem todo carro convocado tinha o defeito.</li>
+<li>Só entraram casos ligados à fabricação de uma peça ou do carro. Ficaram fora recalls sem causa divulgada, como o das trincas no freio do Kwid.</li></ul></div>
+<div><h3>É estimativa do autor</h3><ul>
+<li>Ocorrência, detecção, controle da época e ações propostas. A Renault não publica seus FMEAs nem seus controles.</li>
+<li>Ocorrência: 3 para até 2 semanas de produção afetada, 5 para até 3 meses, 6 para até 1 ano e 7 acima disso.</li>
+<li>Prioridade: a severidade pesa mais que o NPR. Com severidade 9 ou 10, é alta se a ocorrência for 4 ou mais, ou a detecção 7 ou mais. É uma regra própria e simplificada, não a tabela oficial AIAG-VDA.</li>
+<li>As notas depois da ação são metas. Só um acompanhamento na linha poderia confirmá-las.</li></ul></div></div>
+<p class="s" style="margin-top:32px;max-width:none">Feito por <a href="https://github.com/fmpico">fmpico</a>. Veja também a <a href="https://fmpico.github.io/matriz-risco-renault-dacia/">matriz de risco Renault e Dacia</a>, com inspeções reais do Reino Unido. Projeto independente de portfólio, sem vínculo com a Renault.</p></div></section>
+
+<script>{
+const C=/*CASOS*/;
+const $=i=>document.getElementById(i),esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),KEY='fmea-renault-v1',cl=x=>JSON.parse(JSON.stringify(x));
+const nf=n=>n.toLocaleString('pt-BR'),dt=s=>s?s.split('-').reverse().join('/'):'';
+const npr=x=>x.S*x.O*x.D,after=i=>({S:i.S,O:i.acao.O,D:i.acao.D}),cur=i=>i.acao.status=='Concluída'?after(i):i;
+const pri=({S,O,D})=>S>=9?(O>=4||D>=7?'Alta':O>=3||D>=4?'Média':'Baixa'):S>=7?(O>=6&&D>=5?'Alta':O>=4||D>=7?'Média':'Baixa'):S>=4?(O>=8&&D>=7?'Alta':O>=6&&D>=5?'Média':'Baixa'):'Baixa';
+const badge=x=>`<span class="pr ${pri(x)}">${pri(x)}</span>`;
+let st={it:cl(C),sel:'tubo',et:'Todas'},gone=null;
+const ok=s=>s&&Array.isArray(s.it)&&s.it.every(i=>i&&i.id&&i.acao);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+{const m=Math.max(...C.map(c=>c.t));$('g').innerHTML=[...C].sort((a,b)=>b.t-a.t).map(c=>`<div><span>${c.nome}<small>${c.modelo}, ${c.de.slice(0,4)}${c.aviso.slice(0,4)!=c.de.slice(0,4)?' a '+c.aviso.slice(0,4):''}</small></span><b>${nf(c.t)} dias</b><div class="tr" role="img" aria-label="${c.p} dias de produção afetada, mais ${c.t-c.p} dias até a convocação"><i style="width:${c.p/m*100}%"></i><i style="width:${(c.t-c.p)/m*100}%"></i></div></div>`).join('')}
+const get=()=>st.it.find(i=>i.id==st.sel);
+function list(){const ets=['Todas',...new Set(st.it.map(i=>i.etapa).filter(Boolean))];if(!ets.includes(st.et))st.et='Todas';
+ $('et').innerHTML=ets.map(e=>`<option ${e==st.et?'selected':''}>${esc(e)}</option>`).join('');
+ const v=st.it.filter(i=>st.et=='Todas'||i.etapa==st.et).sort((a,b)=>'AMB'.indexOf(pri(cur(a))[0])-'AMB'.indexOf(pri(cur(b))[0])||npr(cur(b))-npr(cur(a)));
+ $('ls').innerHTML=v.map(i=>`<li><button data-i="${esc(i.id)}" aria-pressed="${i.id==st.sel}"><b>${esc(i.nome||'Falha sem nome')}</b><span class="v">NPR ${npr(cur(i))}</span><small>${esc(i.etapa)}${i.modelo?', '+esc(i.modelo):''}${i.acao.status=='Concluída'?'. Ação concluída':''}</small>${badge(cur(i))}</button></li>`).join('')}
+function score(){const i=get();if(!i)return;const a=after(i);
+ $('ba').innerHTML=`<div><small>Antes da ação</small><b>${npr(i)}</b>${badge(i)}</div><span aria-hidden="true">→</span><div><small>${i.acao.status=='Concluída'?'Depois da ação':'Meta com a ação'}</small><b>${npr(a)}</b>${badge(a)}</div>`;
+ for(const k of 'SOD')$('o'+k).textContent=i[k]}
+const FT=[['nome','Nome da falha'],['modelo','Produto ou modelo'],['etapa','Etapa do processo'],['funcao','Função'],['modo','Modo de falha'],['efeito','Efeito para o cliente'],['causa','Causa'],['ctrl','Controle atual']];
+function detail(){const i=get();if(!i){$('d').innerHTML='<p>Nenhuma falha selecionada.</p>';return}
+ const real=!i.meu,opt=(n,m)=>Array.from({length:10},(_,x)=>`<option ${x+1==n?'selected':''}>${x+1}</option>`).join('');
+ const note=(k,t,tag,j)=>`<div class="nt"><label for="n${k}"><h4 style="display:inline">${t}</h4>${real?`<span class="tg ${tag=='real'?'r':''}">${tag=='real'?'do recall':'estimada'}</span>`:''}</label><output id="o${k}" for="n${k}"></output><input type="range" id="n${k}" data-k="${k}" min="1" max="10" value="${i[k]}">${j?`<p class="s">${esc(j)}</p>`:''}</div>`;
+ $('d').innerHTML=(real?`<h3>${esc(i.nome)}</h3><p class="s" style="margin-top:6px">${esc(i.modelo)}. Fabricados de ${dt(i.de)} a ${dt(i.ate)}. ${i.un?i.un+' carros convocados':'Quantidade não confirmada'}.</p>
+ <div class="fx">${[['Função','funcao'],['Modo de falha','modo'],['Efeito','efeito'],['Causa divulgada','causa'],['Controle da época (hipótese)','ctrl']].map(([t,k])=>`<div><small>${t}</small><p>${esc(i[k])}</p></div>`).join('')}<div><small>Fontes</small><p>${i.fontes.map(f=>`<a href="${esc(f[1])}">${esc(f[0])}</a>`).join(', ')}</p></div></div>${i.nota?`<p class="s" style="margin:-8px 0 18px">${esc(i.nota)}</p>`:''}`
+ :`<h3>Sua falha</h3><div class="ac" style="margin:16px 0 22px">${FT.map(([k,t])=>`<label for="t_${k}">${t}<input id="t_${k}" data-t="${k}" value="${esc(i[k])}"></label>`).join('')}</div>`)
+ +note('S','Severidade','real',i.js)+note('O','Ocorrência','est',i.jo)+note('D','Detecção','est',i.jd)
+ +`<div class="ba" id="ba" aria-live="polite"></div><h4>Ação para barrar a falha</h4><div class="ac">
+ <label class="f" for="a_txt">O que fazer<textarea id="a_txt" data-a="txt">${esc(i.acao.txt)}</textarea></label>
+ <label for="a_resp">Responsável<input id="a_resp" data-a="resp" value="${esc(i.acao.resp)}"></label><label for="a_prazo">Prazo<input type="date" id="a_prazo" data-a="prazo" value="${esc(i.acao.prazo)}"></label>
+ <label for="a_O">Ocorrência depois da ação<select id="a_O" data-a="O">${opt(i.acao.O)}</select></label><label for="a_D">Detecção depois da ação<select id="a_D" data-a="D">${opt(i.acao.D)}</select></label>
+ <label class="f" for="a_status">Situação<select id="a_status" data-a="status">${['Proposta','Em andamento','Concluída'].map(s=>`<option ${s==i.acao.status?'selected':''}>${s}</option>`).join('')}</select></label></div>
+ <div class="top" style="margin-bottom:0">${real?'<button id="orig">Voltar às notas originais</button>':'<button id="del">Excluir falha</button>'}</div>`;score()}
+const draw=()=>{list();detail();save()},say=(t,u)=>{$('msg').innerHTML=esc(t)+(u?' <button id="undo" style="margin-left:8px">Desfazer</button>':'')};
+$('ls').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.sel=b.dataset.i;draw();if(innerWidth<=860)$('d').scrollIntoView({block:'start'});else $('ls').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})};
+$('et').onchange=e=>{st.et=e.target.value;list();save()};
+$('d').oninput=e=>{const i=get(),{k,t,a}=e.target.dataset;if(!i)return;if(k)i[k]=+e.target.value;else if(t)i[t]=e.target.value;else if(a)i.acao[a]=a=='O'||a=='D'?+e.target.value:e.target.value;else return;score();list();save()};
+$('d').onclick=e=>{if(e.target.id=='orig'){const n=st.it.findIndex(i=>i.id==st.sel);gone={it:cl(st.it),sel:st.sel};st.it[n]=cl(C.find(c=>c.id==st.sel));draw();say('Notas originais de volta.',1)}
+ if(e.target.id=='del'){gone={it:cl(st.it),sel:st.sel};st.it=st.it.filter(i=>i.id!=st.sel);st.sel=st.it[0]?.id;draw();say('Falha excluída.',1)}};
+$('msg').onclick=e=>{if(e.target.id=='undo'&&gone){st.it=gone.it;st.sel=gone.sel;gone=null;draw();say('Desfeito.')}};
+$('nova').onclick=()=>{const id='m'+Date.now();st.it.push({id,meu:1,nome:'Nova falha',modelo:'',etapa:'Montagem',funcao:'',modo:'',efeito:'',causa:'',ctrl:'',S:5,O:5,D:5,acao:{txt:'',resp:'',prazo:'',status:'Proposta',O:3,D:3}});st.sel=id;st.et='Todas';draw();say('Falha criada. Preencha os campos.');$('t_nome').focus();$('t_nome').select()};
+$('rs').onclick=()=>{gone={it:cl(st.it),sel:st.sel};st.it=[...cl(C),...st.it.filter(i=>i.meu)];st.et='Todas';draw();say('Os oito casos voltaram ao original. Suas falhas foram mantidas.',1)};
+$('cp').onclick=async()=>{const H=['Falha','Modelo','Etapa','Modo de falha','Efeito','Causa','Controle','S','O','D','NPR','Prioridade','Ação','Responsável','Prazo','Situação','O depois','D depois','NPR depois','Prioridade depois'],c=x=>String(x??'').replace(/[\t\r\n]+/g,' ').replace(/^(?=[=+@-])/,"'");
+ const T=[H,...st.it.map(i=>[i.nome,i.modelo,i.etapa,i.modo,i.efeito,i.causa,i.ctrl,i.S,i.O,i.D,npr(i),pri(i),i.acao.txt,i.acao.resp,dt(i.acao.prazo),i.acao.status,i.acao.O,i.acao.D,npr(after(i)),pri(after(i))])].map(r=>r.map(c).join('\t')).join('\n');
+ try{await navigator.clipboard.writeText(T);say('Tabela copiada. Cole no Excel.')}catch{say('O navegador não permitiu copiar.')}};
+const boot=h=>{let s=h&&h.it?h:null;if(!s)try{s=JSON.parse(localStorage.getItem(KEY))}catch{}if(ok(s))st=s;list();detail()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>st);hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
