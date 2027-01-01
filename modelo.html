@@ -27,11 +27,25 @@ input,select,textarea{width:100%;min-height:44px;border:1px solid var(--mut);bor
 .lg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 6px}.lg span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px;background:var(--k)}
 @media(max-width:700px){.g>div{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n v" "t t"}.tr{height:16px}}
 </style>
-<header class="b hero"><div class="w"><div class="tab"></div>
-<h1>Oito falhas saíram da fábrica e viraram recall</h1>
+<style>
+.tp-sr{display:flex;flex-wrap:wrap;gap:0 28px;font-size:15px;border-bottom:1px solid var(--line);margin-bottom:clamp(24px,3.5vw,40px)}
+.tp-sr a,.tp-sr b{display:block;padding:12px 0;font-weight:500;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}.tp-sr a:hover{border-color:var(--sl)}.tp-sr b{font-weight:600;border-color:var(--red)}.tp-sr a:last-child{margin-left:auto}
+.tp-ob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 40px;margin-top:28px}.tp-ob{padding-bottom:clamp(28px,4vw,48px);border-bottom:1px solid var(--line)}.tp-ob h2{font-size:20px;margin-bottom:6px}.tp-ob p{margin:0}
+.tp-in{padding-bottom:0}.tp-ac h2+p{margin:14px 0 24px;font-size:17px}.tp-in{padding-top:clamp(12px,1.5vw,20px)}.tp-in .tp-ld{font-size:19px;max-width:62ch;margin:14px 0 0}
+@media(max-width:820px){.tp-ob{grid-template-columns:minmax(0,1fr)}.tp-sr{display:grid;padding-bottom:8px}.tp-sr a,.tp-sr b{padding:9px 0;margin:0;border:0;min-height:26px}.tp-sr b::after{content:" (você está aqui)";font-weight:400;color:var(--mut)}.tp-sr a:last-child{margin-left:0}}
+</style>
+<header class="b hero tp-in"><div class="w"><nav class="tp-sr" aria-label="Projetos da série"><a href="https://fmpico.github.io/matriz-risco-renault-dacia/">1. Matriz de risco</a><b aria-current="page">2. FMEA de recalls</b><a href="https://fmpico.github.io/seguranca-funcional-direcao/">3. Segurança da direção</a><a href="https://github.com/fmpico/fmea-recalls-renault">Código no GitHub</a></nav>
+<div class="tab"></div>
+<h1>FMEA de recalls da Renault no Brasil</h1>
+<p class="tp-ld">Um estudo de oito falhas de fabricação que viraram recall, para entender que controle teria barrado cada carro ainda na fábrica. O FMEA é o método da indústria para prever falhas e decidir quais tratar primeiro.</p>
+<div class="tp-ob"><div><h2>Objetivo</h2><p>Aplicar o FMEA de processo a casos reais, com datas, defeitos e quantidades tirados dos avisos de recall.</p></div><div><h2>Para que serve</h2><p>Mostrar como uma ação na linha de produção reduz o risco. Serve também como FMEA simples para cadastrar outras falhas.</p></div><div><h2>Como usar</h2><p>Abra um caso, mude as notas e registre uma ação. O risco antes e depois aparece na hora e fica salvo só no seu navegador.</p></div></div>
+</div></header>
+
+<section class="b tp-ac"><div class="w">
+<h2>Oito falhas saíram da fábrica e viraram recall</h2>
 <p>Nestes recalls da Renault no Brasil, passaram de 4 meses a mais de 3 anos entre o primeiro carro afetado e a convocação dos donos. A mediana foi de 327 dias.</p>
 <div class="lg s"><span style="--k:var(--red)">Período em que saíram carros afetados</span><span style="--k:var(--sl)">Do último carro afetado até a convocação</span></div>
-<div class="g" id="g"></div></div></header>
+<div class="g" id="g"></div></div></section>
 
 <style>
 .q{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 40px;margin-top:22px}@media(max-width:820px){.q{grid-template-columns:minmax(0,1fr)}}.q h4{font-size:18px;margin-bottom:4px}
@@ -70,7 +84,7 @@ input,select,textarea{width:100%;min-height:44px;border:1px solid var(--mut);bor
 <li>Ocorrência: 3 para até 2 semanas de produção afetada, 5 para até 3 meses, 6 para até 1 ano e 7 acima disso.</li>
 <li>Prioridade: a severidade pesa mais que o NPR. Com severidade 9 ou 10, é alta se a ocorrência for 4 ou mais, ou a detecção 7 ou mais. É uma regra própria e simplificada, não a tabela oficial AIAG-VDA.</li>
 <li>As notas depois da ação são metas. Só um acompanhamento na linha poderia confirmá-las.</li></ul></div></div>
-<p class="s" style="margin-top:32px;max-width:none">Feito por <a href="https://github.com/fmpico">fmpico</a>. Segundo de três projetos: <a href="https://fmpico.github.io/matriz-risco-renault-dacia/">onde os carros falham na rua</a>, como a fábrica poderia evitar e <a href="https://fmpico.github.io/seguranca-funcional-direcao/">como o sistema deve se proteger</a>. Projeto independente de portfólio, sem vínculo com a Renault.</p></div></section>
+<p class="s" style="margin-top:32px;max-width:none">Feito por <a href="https://github.com/fmpico">fmpico</a>. Projeto independente de portfólio, sem vínculo com a Renault.</p></div></section>
 
 <script>{
 const C=/*CASOS*/;
