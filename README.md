@@ -50,8 +50,10 @@ A Renault não publica seus FMEAs nem seus controles de processo.
 
 Os dados ficam em `casos.json`, com as fontes de cada recall. Depois de editar, rode `python montar.py` para gerar o `index.html`. Não é preciso instalar nada além do Python.
 
-## Projeto relacionado
+## Os três projetos
 
-[Matriz de risco Renault e Dacia](https://github.com/fmpico/matriz-risco-renault-dacia): onde os carros falham na rua, com 17,9 milhões de inspeções reais do Reino Unido.
+1. [Matriz de risco](https://github.com/fmpico/matriz-risco-renault-dacia): onde os carros falham na rua.
+2. **FMEA de recalls**: como a fábrica poderia evitar.
+3. [Segurança funcional](https://github.com/fmpico/seguranca-funcional-direcao): como o sistema deve se proteger.
 
 Projeto independente de portfólio, sem vínculo com a Renault.
